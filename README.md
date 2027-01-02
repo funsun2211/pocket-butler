@@ -1,5 +1,9 @@
 # Pocket Butler 🎄
 
+**Live mirror demo:** https://pocket-butler-mirror.pages.dev/
+(The original Sprite's $1 free trial has ended, so this mirror runs the same
+commands locally in your browser.)
+
 My personal agent for Fly.io Hack-mas. It lives on a Sprite and keeps my notes
 and todos in its own little SQLite database. Ask it to remember something, add
 a task, or give the morning brief — the brief pulls my GitHub identity through
